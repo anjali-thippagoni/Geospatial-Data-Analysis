@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Streamlit/Folium temp
+.streamlit/
+
+# Reports generated locally (keep reports directory, ignore actual report files if needed, or check in reports template)
+# We can ignore HTML/MD report output except README
+reports/*.html
+reports/*.md
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
